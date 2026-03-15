@@ -1,0 +1,9 @@
+# Claude Code
+.claude/
+
+# Binaries
+freshket-calculator
+*.exe
+
+# Go build cache
+/vendor/
